@@ -14,16 +14,16 @@ The ``alembic`` extension conflicts with the [``alembic``](https://pypi.org/proj
 
 The wheels can be downloaded from the [Releases](https://github.com/cgohlke/pyalembic-wheels/releases) page.
 
-## Release 2026.7.4
+## Release 2026.12.14
 
 This release was built from the following source code:
 
-- [alembic](https://github.com/alembic/alembic) 1.8.12
-- [boost](https://www.boost.org/users/download/) 1.91.0
+- [alembic](https://github.com/alembic/alembic) 1.8.13
+- [boost](https://www.boost.org/users/download/) 1.92.0
 - [hdf5](https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.8/hdf5-1.8.23/src/hdf5-1.8.23.zip) 1.8.23
-- [imath](https://github.com/AcademySoftwareFoundation/Imath) 3.2.2
-- [libaec](https://github.com/Deutsches-Klimarechenzentrum/libaec) 1.1.7
-- [zlib](https://github.com/madler/zlib) 1.3.2
+- [imath](https://github.com/AcademySoftwareFoundation/Imath) 3.2.3
+- [libaec](https://github.com/Deutsches-Klimarechenzentrum/libaec) 1.1.8
+- [zlib](https://github.com/madler/zlib) 1.4
 
 ## Build system
 
